@@ -4,6 +4,20 @@ A dark theme and five companion scripts for Jellyfin 12.4 and newer.
 
 Refined starts from [Abyss for Jellyfin](https://github.com/AumGupta/abyss-jellyfin) by Om Gupta and standardizes corner radii, item detail pages, header contrast, and playback controls across Jellyfin's React/MUI and legacy web views.
 
+## Screenshots
+
+### Home and spotlight
+
+![Home page with spotlight banner and Continue Watching](./docs/screenshots/home.png)
+
+### Series detail page
+
+![Series detail hero with clearlogo, metadata, and two-column specs](./docs/screenshots/detail-series.png)
+
+### Season page navigation
+
+![Season page with underlined season tabs and episode list](./docs/screenshots/detail-season.png)
+
 ## What is included
 
 - `refined.css`: Dark theme stylesheet with consistent corner radii (6px artwork, 8px fields, 10px icon highlights, 12px buttons, 20px floating menus), full-bleed detail heroes, and transparent playback headers.
