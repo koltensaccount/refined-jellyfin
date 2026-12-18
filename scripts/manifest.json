@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Abyss Direct-DOM Spotlight",
+    "file": "scripts/spotlight.js",
+    "enabled": true,
+    "requiresAuth": false,
+    "module": false
+  },
+  {
+    "name": "Abyss Remove from Continue Watching",
+    "file": "scripts/remove-from-continue-watching.js",
+    "enabled": true,
+    "requiresAuth": false,
+    "module": false
+  },
+  {
+    "name": "Detail Hero HD Episode Snapshot",
+    "file": "scripts/detail-hero-hd.js",
+    "enabled": true,
+    "requiresAuth": false,
+    "module": false
+  },
+  {
+    "name": "Adaptive Header Contrast",
+    "file": "scripts/adaptive-header.js",
+    "enabled": true,
+    "requiresAuth": false,
+    "module": false
+  },
+  {
+    "name": "Detail Season Navigation & Backdrop Fallback",
+    "file": "scripts/detail-season-nav.js",
+    "enabled": true,
+    "requiresAuth": false,
+    "module": false
+  }
+]
