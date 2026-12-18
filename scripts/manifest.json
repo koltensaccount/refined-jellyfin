@@ -33,5 +33,12 @@
     "enabled": true,
     "requiresAuth": false,
     "module": false
+  },
+  {
+    "name": "Refined Hide Favorites in Navigation",
+    "file": "scripts/hide-favorites.js",
+    "enabled": true,
+    "requiresAuth": false,
+    "module": false
   }
 ]

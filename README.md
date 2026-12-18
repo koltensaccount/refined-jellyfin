@@ -1,6 +1,6 @@
 # Refined for Jellyfin
 
-A dark theme and five companion scripts for Jellyfin 12.4 and newer.
+A dark theme and six companion scripts for Jellyfin 12.4 and newer.
 
 Refined starts from [Abyss for Jellyfin](https://github.com/AumGupta/abyss-jellyfin) by Om Gupta and standardizes corner radii, item detail pages, header contrast, and playback controls across Jellyfin's React/MUI and legacy web views.
 
@@ -26,19 +26,20 @@ Refined starts from [Abyss for Jellyfin](https://github.com/AumGupta/abyss-jelly
 - `scripts/detail-hero-hd.js`: Replaces low-resolution episode stills in the detail hero with HD images.
 - `scripts/adaptive-header.js`: Adjusts top bar contrast based on the brightness of the artwork behind it.
 - `scripts/detail-season-nav.js`: Adds underlined season tabs on season pages, links the show clearlogo back to the parent series page, and falls back to the parent backdrop when a season has none.
+- `scripts/hide-favorites.js`: Adds a per-user "Hide Favorites in navigation" checkbox to User Profile Home settings (`#/mypreferenceshome`), synced across devices via Jellyfin DisplayPreferences.
 
 See [docs/theme-decisions.md](./docs/theme-decisions.md) for the full list of visual rules.
 
 ## Requirements
 
 - Jellyfin 12.4 or newer
-- For the five companion scripts: the File Transformation plugin and the JavaScript Injector plugin (4.2+)
+- For the six companion scripts: the File Transformation plugin and the JavaScript Injector plugin (4.2+)
 
 ## Install
 
 ### Full install (CSS and scripts)
 
-Run `install.sh` against your Jellyfin config directory. It writes a fresh `branding.xml` that imports `refined.css` from jsDelivr, downloads the five scripts from this repository, and writes `Jellyfin.Plugin.JavaScriptInjector.xml`.
+Run `install.sh` against your Jellyfin config directory. It writes a fresh `branding.xml` that imports `refined.css` from jsDelivr, downloads the six scripts from this repository, and writes `Jellyfin.Plugin.JavaScriptInjector.xml`.
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/koltensaccount/refined-jellyfin/main/install.sh | bash -s -- /path/to/jellyfin/config
@@ -62,7 +63,7 @@ Open Dashboard, then General, then Custom CSS, and paste:
 
 ## Related
 
-- [koltensaccount/jellyfin-discover](https://github.com/koltensaccount/jellyfin-discover): Native Jellyfin plugin for a Seerr-backed Discover page, home screen Discover shelves, Library Order positioning, and a per-user Hide Favorites toggle.
+- [koltensaccount/jellyfin-discover](https://github.com/koltensaccount/jellyfin-discover): Native Jellyfin plugin for a Seerr-backed Discover page, home screen Discover shelves, and Library Order positioning.
 
 ## Credits and license
 
